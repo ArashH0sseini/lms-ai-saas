@@ -1,27 +1,34 @@
+import Header from "@/components/Header";
 
 export default function Home() {
   return (
     <div className="min-h-screen bg-[#09090b] text-white overflow-hidden">
       <div className="fixed inset-0 pointer-events-none">
-        <div className="absolute top-[-20%] left-[-10%] w-[600px] h-[600px]
-        bg-violet-600/20 rounded-full blur-[120px] animate-pulse" />
-          
-          <div className="absolute bottom-[-10%] right-[-10%] 
-          w-[500px] h-[500px] bg-fuchsia-600/15 rounded-full 
-          blur-[100px] animate-pulse" />
+        <div
+          className="absolute top-[-20%] left-[-10%] w-[600px] h-[600px]
+        bg-violet-600/20 rounded-full blur-[120px] animate-pulse"
+        />
 
-          <div className="absolute top-[40%] right-[20%] 
+        <div
+          className="absolute bottom-[-10%] right-[-10%] 
+          w-[500px] h-[500px] bg-fuchsia-600/15 rounded-full 
+          blur-[100px] animate-pulse"
+        />
+
+        <div
+          className="absolute top-[40%] right-[20%] 
           w-[400px] h-[400px] bg-cyan-500/15 rounded-full 
-          blur-[80px] animate-pulse" 
+          blur-[80px] animate-pulse"
           style={{
-            animationDelay: '2s',
+            animationDelay: "2s",
           }}
-          />
+        />
       </div>
 
-      <div className="fixed inset-0 pointer-events-none opacity-[0.015]"
-      style={{
-        backgroundImage: `url("data:image/svg+xml,%3Csvg viewBox="0 0 256
+      <div
+        className="fixed inset-0 pointer-events-none opacity-[0.015]"
+        style={{
+          backgroundImage: `url("data:image/svg+xml,%3Csvg viewBox="0 0 256
         256' xmlns='http://www.w3.org/2000/svg"%3E%3Cfilter
         id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise'
         baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/
@@ -29,6 +36,8 @@ export default function Home() {
         (%23noise Filter) '/%3E%3C/svg%3E")`,
         }}
       />
+
+      <Header />
     </div>
   );
 }
